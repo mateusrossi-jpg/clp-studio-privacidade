@@ -55,7 +55,9 @@
     <h2>1. Compromisso com a Privacidade</h2>
     <p>
       O <strong>CLP Studio</strong> permite criar e simular projetos Ladder e telas IHM localmente, sem cadastro
-      em um serviço do desenvolvedor. Não coletamos os projetos em servidores do desenvolvedor.
+      para os recursos gratuitos. A edição e a simulação continuam disponíveis offline. Uma conta é solicitada
+      somente para comprar ou restaurar a licença comercial; os projetos não são enviados aos servidores do
+      desenvolvedor.
     </p>
 
     <h2>2. Dados no Dispositivo</h2>
@@ -65,9 +67,33 @@
         Outros aplicativos ou serviços escolhidos por você podem receber e tratar os arquivos conforme suas políticas.</li>
     </ul>
 
-    <h2>3. Compras no Aplicativo</h2>
+    <h2>3. Conta, Licença e Compras</h2>
     <p>
-      O aplicativo não oferece compras no aplicativo.
+      A conta opcional usa Firebase Authentication (Google) para armazenar o e-mail e o identificador da conta,
+      verificar o e-mail e restaurar a licença. A compra é processada pela Google Play; o CLP Studio não recebe
+      dados de cartão ou de pagamento.
+    </p>
+    <p>
+      Para validar e restaurar a licença, o token de compra é enviado por conexão segura ao backend Firebase e à
+      API para desenvolvedores da Google Play. O backend armazena somente o hash SHA-256 do token, associado ao
+      identificador da conta, ao produto, ao estado e ao horário de validação. O Firebase App Check e o Play
+      Integrity são usados para verificar a autenticidade do app nas chamadas comerciais. Esses dados não são
+      usados para publicidade ou criação de perfil.
+    </p>
+    <p>
+      Depois da primeira validação, o estado da licença vitalícia pode ser mantido no mesmo dispositivo em um
+      registro criptografado pelo Android Keystore para permitir uso offline. A revogação só pode ser aplicada
+      localmente quando o dispositivo voltar a consultar o backend.
+    </p>
+    <p id="exclusao-de-conta">
+      Você pode excluir a conta no aplicativo em <strong>Conta e licença → Excluir conta</strong>. A exclusão
+      remove a conta Firebase e os dados de licença associados no backend. A compra permanece registrada na
+      Google Play, mas a licença não pode ser restaurada em outra conta; você pode perder o acesso pago.
+      Para solicitar a exclusão sem acessar o aplicativo, envie um e-mail para
+      <a href="mailto:eletricsystemsbr@gmail.com?subject=Exclus%C3%A3o%20de%20conta%20CLP%20Studio">eletricsystemsbr@gmail.com</a>
+      informando o endereço usado na conta do CLP Studio. Não envie sua senha, códigos de verificação ou
+      comprovantes de pagamento no pedido. O atendimento pode solicitar confirmação de que a conta é sua.
+      Projetos e arquivos armazenados no dispositivo ou exportados não são apagados pela exclusão da conta.
     </p>
 
     <h2>4. Sem Anúncios e Sem Rastreamento Publicitário</h2>
@@ -79,9 +105,12 @@
     <h2>5. Conexões e Destinatários</h2>
     <p>
       A simulação e a edição não exigem conexão à internet. O app não envia projetos automaticamente a um
-      servidor do desenvolvedor. O compartilhamento de arquivos depende da escolha do usuário no sistema.
+      servidor do desenvolvedor. Internet e Firebase são usados somente para autenticação, verificação/restauração
+      da compra e exclusão da conta. O compartilhamento de arquivos depende da escolha do usuário no sistema.
     </p>
     <ul>
+      <li><strong>Destinatários comerciais:</strong> Firebase/Google e Google Play recebem os dados mínimos
+        necessários para autenticação, integridade e validação da compra.</li>
       <li><strong>Política de privacidade:</strong> o link no aplicativo abre o navegador do dispositivo, que acessa
         o site da política e segue suas próprias configurações de privacidade.</li>
     </ul>
@@ -98,9 +127,11 @@
       Se essa chave ficar indisponível, o autosave pode não ser recuperável. Os arquivos de projeto exportados
       são portáteis e não são criptografados pelo aplicativo.
     </p>
+
     <h2>7. Crianças e Adolescentes</h2>
     <p>
-      O CLP Studio é uma ferramenta técnica de simulação e não exige a criação de conta.
+      O CLP Studio é uma ferramenta técnica profissional e não é direcionado a crianças. A conta é opcional e
+      necessária somente para os recursos comerciais.
     </p>
 
     <h2>8. Contato</h2>
