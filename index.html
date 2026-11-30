@@ -81,6 +81,15 @@
       usados para publicidade ou criação de perfil.
     </p>
     <p>
+      Os SDKs do Firebase e os serviços do Google também podem processar dados técnicos necessários para
+      autenticação, segurança e funcionamento, como endereço IP, informações do dispositivo e do app, versões
+      dos SDKs, identificadores de instalação e tokens de integridade ou de mensagens. O Firebase é inicializado
+      no Android ao iniciar o app; os dados processados dependem dos serviços utilizados e da configuração.
+      Consulte as informações do
+      <a href="https://firebase.google.com/docs/android/play-data-disclosure">Firebase para Android</a>
+      e da <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.
+    </p>
+    <p>
       Depois da primeira validação, o estado da licença vitalícia pode ser mantido no mesmo dispositivo em um
       registro criptografado pelo Android Keystore para permitir uso offline. A revogação só pode ser aplicada
       localmente quando o dispositivo voltar a consultar o backend.
@@ -105,8 +114,9 @@
     <h2>5. Conexões e Destinatários</h2>
     <p>
       A simulação e a edição não exigem conexão à internet. O app não envia projetos automaticamente a um
-      servidor do desenvolvedor. Internet e Firebase são usados somente para autenticação, verificação/restauração
-      da compra e exclusão da conta. O compartilhamento de arquivos depende da escolha do usuário no sistema.
+      servidor do desenvolvedor. A integração comercial inicializa o Firebase no Android e usa serviços de
+      autenticação, integridade, verificação/restauração da compra e exclusão da conta. O compartilhamento de
+      arquivos depende da escolha do usuário no sistema.
     </p>
     <ul>
       <li><strong>Destinatários comerciais:</strong> Firebase/Google e Google Play recebem os dados mínimos
