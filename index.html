@@ -49,7 +49,7 @@
     <p class="meta">
       Aplicativo: <strong>CLP Studio</strong> (<code>com.studio.plc</code>)<br />
       Responsável: <strong>Rossi Elétrica / Landell</strong><br />
-      Última atualização: <strong>Novembro de 2026</strong>
+      Última atualização: <strong>Dezembro de 2026</strong>
     </p>
 
     <h2>1. Compromisso com a Privacidade</h2>
@@ -69,9 +69,10 @@
 
     <h2>3. Conta, Licença e Compras</h2>
     <p>
-      A conta opcional usa Firebase Authentication (Google) para armazenar o e-mail e o identificador da conta,
-      verificar o e-mail e restaurar a licença. A compra é processada pela Google Play; o CLP Studio não recebe
-      dados de cartão ou de pagamento.
+      A conta opcional usa Firebase Authentication (Google) para autenticar por e-mail e senha ou Google
+      e manter o identificador da conta e os dados de autenticação usados. O provedor
+      escolhido também trata seus dados segundo sua própria política. A compra é processada pela Google Play;
+      o CLP Studio não recebe dados de cartão ou de pagamento.
     </p>
     <p>
       Para validar e restaurar a licença, o token de compra é enviado por conexão segura ao backend Firebase e à
@@ -96,15 +97,22 @@
     </p>
     <p id="exclusao-de-conta">
       Você pode excluir a conta no aplicativo em <strong>Conta e licença → Excluir conta</strong>. A exclusão
-      remove a conta Firebase e os dados de licença associados no backend. A compra permanece registrada na
-      Google Play, mas a licença não pode ser restaurada em outra conta; você pode perder o acesso pago.
+      remove a conta Firebase, os dados de licença associados e eventuais autorizações pendentes de recuperação no
+      backend. A compra permanece registrada na Google Play, mas não é restaurada automaticamente em outra conta.
+      Caso precise recuperar o acesso pago em uma nova conta verificada após a exclusão, solicite suporte pelo
+      e-mail <a href="mailto:eletricsystemsbr@gmail.com?subject=Recupera%C3%A7%C3%A3o%20de%20compra%20CLP%20Studio">eletricsystemsbr@gmail.com</a>.
+      Após verificação independente de titularidade, o backend registra uma autorização de uso único contendo o
+      identificador da nova conta e o hash SHA-256 do número do pedido, válida por até <strong>72 horas</strong> e
+      excluída após o uso e inválida após a expiração. E-mails de solicitação de suporte são mantidos apenas pelo
+      tempo necessário ao atendimento e excluídos em até <strong>30 dias</strong> após o encerramento.
       Para excluir a conta sem instalar o aplicativo, acesse a
       <a href="https://plcstudio-5fecb.web.app/">página de exclusão de conta</a>,
-      entre com a conta e confirme a exclusão. A página usa Firebase Authentication e reCAPTCHA Enterprise
+      entre com e-mail e senha e confirme a exclusão. Para contas Google, Apple ou telefone, solicite a exclusão
+      pelo suporte indicado abaixo. A página usa Firebase Authentication e reCAPTCHA Enterprise
       para autenticação e proteção contra abuso; esses serviços do Google podem processar dados técnicos como
       endereço IP e informações do navegador, conforme a
       <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.
-      Para solicitar ajuda, envie um e-mail para
+      Para solicitar ajuda na exclusão, envie um e-mail para
       <a href="mailto:eletricsystemsbr@gmail.com?subject=Exclus%C3%A3o%20de%20conta%20CLP%20Studio">eletricsystemsbr@gmail.com</a>
       informando o endereço usado na conta do CLP Studio. Não envie sua senha, códigos de verificação ou
       comprovantes de pagamento no pedido. O atendimento pode solicitar confirmação de que a conta é sua.
